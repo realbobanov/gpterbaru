@@ -1,0 +1,21 @@
+[
+    {
+      "id": "1",
+      "title": "Retreat Pemuda 2025",
+      "image": "/static/img/uploads/retreat-2025.jpg",
+      "description": "Kegiatan retreat pemuda di Pacet yang diikuti 50+ peserta dengan tema 'Pembaruan dalam Kristus'",
+      "date": "2025-09-15",
+      "category": "retreat",
+      "published": true
+    },
+    {
+      "id": "2",
+      "title": "Pelayanan Multimedia Ibadah Raya",
+      "image": "/static/img/uploads/multimedia-service.jpg", 
+      "description": "Tim multimedia melayani dalam ibadah raya dengan sistem audio visual terbaru",
+      "date": "2025-10-01",
+      "category": "pelayanan",
+      "published": true
+    }
+  ]
+  

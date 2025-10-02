@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerakan Pemuda GPIB Cahaya Anugerah Surabaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <h2>GP GPIB Cahaya Anugerah</h2>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="#home" class="nav-link">Beranda</a>
+                    <a href="#profil" class="nav-link">Profil GP</a>
+                    <a href="#informasi" class="nav-link">Informasi</a>
+                    <a href="#warta" class="nav-link">Warta</a>
+                    <a href="#dokumentasi" class="nav-link">Dokumentasi</a>
+                    <a href="#kontak" class="nav-link">Kontak</a>
+                </div>
+                <button class="nav-toggle" id="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Gerakan Pemuda GPIB Cahaya Anugerah Surabaya</h1>
+                <h2>Project Revival 2025-2027</h2>
+                <p>Menjadi gerakan pemuda-pemudi yang berakar di dalam Kristus dan bertumbuh di dalamnya sehingga dapat berdampak bagi lingkungan gereja dan masyarakat.</p>
+                <button class="btn btn--primary btn--lg" onclick="scrollToSection('profil')">Pelajari Lebih Lanjut</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profil GP Section -->
+    <section id="profil" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Profil Gerakan Pemuda</h2>
+                <p>Mengenal lebih dalam tentang visi, misi, dan komunitas kami</p>
+            </div>
+
+            <!-- Loading state for profile -->
+            <div id="profile-loading" class="loading-section">
+                <div class="loading-spinner"></div>
+                <p>Memuat profil...</p>
+            </div>
+
+            <!-- Profile content (will be populated by JavaScript) -->
+            <div id="profile-content" class="hidden">
+                <!-- Vision -->
+                <div class="card mb-32">
+                    <div class="card__body">
+                        <h3>Visi Kami</h3>
+                        <p id="vision-text" class="vision-text"></p>
+                    </div>
+                </div>
+
+                <!-- Mission -->
+                <div class="card mb-32">
+                    <div class="card__body">
+                        <h3>Misi Kami</h3>
+                        <div id="mission-list" class="mission-list">
+                            <!-- Mission items will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Communities -->
+                <div class="communities-section">
+                    <h3 class="communities-title">Komunitas Kami</h3>
+                    <div id="communities-grid" class="communities-grid">
+                        <!-- Community cards will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Bible Verse -->
+                <div class="bible-verse">
+                    <blockquote id="bible-verse-content">
+                        <!-- Bible verse will be populated by JavaScript -->
+                    </blockquote>
+                </div>
+            </div>
+
+            <!-- Error state for profile -->
+            <div id="profile-error" class="error-section hidden">
+                <p>Gagal memuat profil. Menampilkan konten default.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Informasi Section -->
+    <section id="informasi" class="section bg-secondary">
+        <div class="container">
+            <div class="section-header">
+                <h2>Informasi</h2>
+                <p>Program dan kegiatan terkini dari Gerakan Pemuda</p>
+            </div>
+
+            <!-- Loading state for info -->
+            <div id="info-loading" class="loading-section">
+                <div class="loading-spinner"></div>
+                <p>Memuat informasi...</p>
+            </div>
+
+            <!-- Info content -->
+            <div id="info-content" class="hidden">
+                <div id="info-grid" class="info-grid">
+                    <!-- Info cards will be populated by JavaScript -->
+                </div>
+
+                <div id="contact-info" class="contact-info">
+                    <!-- Contact info will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Error state for info -->
+            <div id="info-error" class="error-section hidden">
+                <p>Gagal memuat informasi. Menampilkan konten default.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Warta Section -->
+    <section id="warta" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Warta</h2>
+                <p>Berita dan pengumuman terbaru dari Gerakan Pemuda</p>
+            </div>
+
+            <div class="cms-note">
+                <p><em>📝 Konten dapat dikelola melalui Netlify CMS - Tambah/Edit/Hapus artikel</em></p>
+            </div>
+
+            <!-- Search and filter for Warta -->
+            <div class="warta-controls">
+                <div class="search-box">
+                    <input type="text" id="warta-search" placeholder="Cari artikel..." class="form-control">
+                </div>
+                <div class="filter-box">
+                    <select id="warta-filter" class="form-control">
+                        <option value="">Semua Kategori</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Loading state for warta -->
+            <div id="warta-loading" class="loading-section">
+                <div class="loading-spinner"></div>
+                <p>Memuat berita...</p>
+            </div>
+
+            <!-- Warta content -->
+            <div id="warta-content" class="hidden">
+                <div id="warta-grid" class="warta-grid">
+                    <!-- Warta cards will be populated by JavaScript -->
+                </div>
+                <div id="warta-pagination" class="pagination-controls">
+                    <!-- Pagination will be added by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Empty state for warta -->
+            <div id="warta-empty" class="empty-state hidden">
+                <h3>Belum ada warta tersedia</h3>
+                <p>Konten akan ditambahkan melalui sistem CMS</p>
+            </div>
+
+            <!-- Error state for warta -->
+            <div id="warta-error" class="error-section hidden">
+                <p>Gagal memuat warta. Silakan coba lagi nanti.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dokumentasi Section -->
+    <section id="dokumentasi" class="section bg-secondary">
+        <div class="container">
+            <div class="section-header">
+                <h2>Dokumentasi</h2>
+                <p>Galeri foto kegiatan dan pelayanan Gerakan Pemuda</p>
+            </div>
+
+            <div class="cms-note">
+                <p><em>📸 Konten dapat dikelola melalui Netlify CMS - Tambah/Edit/Hapus dokumentasi</em></p>
+            </div>
+
+            <!-- Filter for Dokumentasi -->
+            <div class="dokumentasi-controls">
+                <div class="filter-tabs" id="dokumentasi-filters">
+                    <button class="filter-tab active" data-category="">Semua</button>
+                    <!-- Additional filter buttons will be added by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Loading state for dokumentasi -->
+            <div id="dokumentasi-loading" class="loading-section">
+                <div class="loading-spinner"></div>
+                <p>Memuat dokumentasi...</p>
+            </div>
+
+            <!-- Dokumentasi content -->
+            <div id="dokumentasi-content" class="hidden">
+                <div id="dokumentasi-grid" class="documentation-grid">
+                    <!-- Documentation cards will be populated by JavaScript -->
+                </div>
+                <div id="dokumentasi-load-more" class="load-more-section">
+                    <button id="load-more-btn" class="btn btn--outline hidden">Muat Lebih Banyak</button>
+                </div>
+            </div>
+
+            <!-- Empty state for dokumentasi -->
+            <div id="dokumentasi-empty" class="empty-state hidden">
+                <h3>Belum ada dokumentasi tersedia</h3>
+                <p>Dokumentasi kegiatan akan ditambahkan melalui sistem CMS</p>
+            </div>
+
+            <!-- Error state for dokumentasi -->
+            <div id="dokumentasi-error" class="error-section hidden">
+                <p>Gagal memuat dokumentasi. Silakan coba lagi nanti.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="kontak" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GPIB Cahaya Anugerah Surabaya</h3>
+                    <p>Gerakan Pemuda yang berkomitmen dalam pelayanan dan persekutuan</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/GP_GPIBCANUG" target="_blank" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <p>Andreas: +6282237646095</p>
+                    <p>Instagram: @GP_GPIBCANUG</p>
+                    <p>Surabaya, Jawa Timur</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#profil">Profil GP</a></li>
+                        <li><a href="#informasi">Informasi</a></li>
+                        <li><a href="#warta">Warta</a></li>
+                        <li><a href="#dokumentasi">Dokumentasi</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Gerakan Pemuda GPIB Cahaya Anugerah Surabaya. Project Revival 2025-2027.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for reading full articles -->
+    <div id="article-modal" class="modal hidden">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title"></h3>
+                <button id="modal-close" class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="modal-meta" class="modal-meta"></div>
+                <div id="modal-content-text"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for viewing documentation images -->
+    <div id="image-modal" class="modal hidden">
+        <div class="modal-overlay" id="image-modal-overlay"></div>
+        <div class="modal-content image-modal-content">
+            <div class="modal-header">
+                <h3 id="image-modal-title"></h3>
+                <button id="image-modal-close" class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="image-modal-placeholder" class="image-placeholder"></div>
+                <p id="image-modal-description"></p>
+                <div id="image-modal-meta" class="modal-meta"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

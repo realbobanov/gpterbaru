@@ -1,0 +1,28 @@
+{
+    "vision": "Menjadi Sebuah gerakan pemuda-pemudi yang berakar di dalam kristus dan bertumbuh di dalamnya sehingga dapat berdampak bagi lingkungan gereja dan masyarakat.",
+    "mission": [
+      "Menjadi wadah persekutuan yang nyaman dan inklusif untuk seluruh anggota yang berminat.",
+      "Memperdalam iman & pengetahuan melalui ibadah pelkat dan kegiatan komunitas Gerakan Pemuda.",
+      "Melayani di lingkungan gereja dalam berbagai kesempatan dan bidang yang ada.",
+      "Berani mengambil peran di lingkungan masyarakat baik secara individu maupun kelompok."
+    ],
+    "communities": [
+      {
+        "name": "MULTIMEDIA",
+        "description": "Sebagai generasi yang melek teknologi, Multimedia sudah seharusnya menjadi andalan para pemuda-pemudi dalam pelayanan baik di ibadah umum, pelkat dan acara lainnya."
+      },
+      {
+        "name": "MUSIK",
+        "description": "Meningkatnya banyak pemuda dan pemudi yang memiliki kemampuan dasar dalam bermain musik, akan menjadi pondasi kuat kedepannya dalam pelayanan musik di gereja."
+      },
+      {
+        "name": "SPORT", 
+        "description": "Olahraga tidak hanya sekedar untuk 'having fun' tetapi juga bisa membangun kedisiplinan dan mengasah kemampuan baik dalam olahraga dan juga solidaritas."
+      }
+    ],
+    "bible_verse": {
+      "reference": "Yakobus 2:26",
+      "text": "Sebab seperti tubuh tanpa roh adalah mati, demikian jugalah iman tanpa perbuatan-perbuatan adalah mati."
+    }
+  }
+  
